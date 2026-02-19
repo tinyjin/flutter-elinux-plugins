@@ -1,0 +1,21 @@
+name: flutter_secure_storage_elinux
+description: eLinux implementation of the flutter_secure_storage plugin.
+homepage: https://github.com/flutter-elinux/flutter-elinux-plugins
+repository: https://github.com/flutter-elinux/flutter-elinux-plugins/tree/main/packages/flutter_secure_storage
+version: 0.1.0
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+  flutter: ">=3.7.0"
+
+flutter:
+  plugin:
+    implements: flutter_secure_storage
+    platforms:
+      elinux:
+        pluginClass: FlutterSecureStorageElinuxPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage_platform_interface: ^1.1.2

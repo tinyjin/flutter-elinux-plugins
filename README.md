@@ -17,9 +17,10 @@ The plugins for elinux are basically designed to be API compatible with the offi
 | ------------------ | ---------------- |
 | [video_player_elinux](packages/video_player) | [video_player](https://github.com/flutter/packages/tree/main/packages/video_player/video_player) |
 | [camera_elinux](packages/camera) | [camera](https://github.com/flutter/packages/tree/main/packages/camera/camera) |
-| [audioplayers_elinux](packages/audioplayers) | [audioplayers](https://github.com/bluefireteam/audioplayers/tree/main/packages/audioplayers)
+| [audioplayers_elinux](packages/audioplayers) | [audioplayers](https://github.com/bluefireteam/audioplayers/tree/main/packages/audioplayers) |
 | [path_provider_elinux](packages/path_provider) | [path_provider](https://github.com/flutter/packages/tree/main/packages/path_provider) |
 | [shared_preferences_elinux](packages/shared_preferences) | [shared_preferences](https://github.com/flutter/packages/tree/main/packages/shared_preferences) |
+| [flutter_secure_storage_elinux](packages/flutter_secure_storage) | [flutter_secure_storage](https://github.com/juliansteenbakker/flutter_secure_storage) |
 | [joystick](packages/joystick) | - |
 |[flutter-webrtc](https://github.com/flutter-webrtc/flutter-webrtc)|<- Thanks, [@cloudwebrtc](https://github.com/cloudwebrtc)|
 
@@ -31,5 +32,4 @@ For help getting started with Flutter for eLinux, view our online
 ## Thanks
 
 This repository was previously hosted on [sony/flutter-elinux-plugins](https://github.com/sony/flutter-elinux-plugins). Thanks to sony for creating these plugins and maintaining them for 4 years.
-
 
